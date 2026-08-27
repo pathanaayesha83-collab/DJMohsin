@@ -1,0 +1,697 @@
+/* =========================================
+   DJ MOHSIN - ABOUT PAGE
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #08050d;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+    background: rgba(5, 3, 10, 0.94);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #321d42;
+    padding: 16px 0;
+}
+
+.navbar-brand {
+    font-size: 22px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.navbar-brand i {
+    color: #ff3cac;
+}
+
+.navbar-brand span {
+    color: #b55cff;
+}
+
+.nav-link {
+    color: #ddd !important;
+    font-weight: 600;
+    margin-left: 18px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #c966ff !important;
+}
+
+
+/* ================= HERO ================= */
+
+.about-hero {
+
+    min-height: 480px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding-top: 70px;
+
+    background:
+
+        radial-gradient(
+            circle at center,
+            #3a1455,
+            #170a24 45%,
+            #08050d 80%
+        );
+
+}
+
+
+.small-title {
+
+    color: #c56cff;
+
+    letter-spacing: 5px;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+}
+
+
+.about-hero h1 {
+
+    font-size: clamp(45px, 8vw, 80px);
+
+    font-weight: 900;
+
+    margin: 15px 0;
+
+}
+
+
+.about-hero h1 span {
+
+    background:
+
+        linear-gradient(
+            90deg,
+            #a855f7,
+            #ff3cac
+        );
+
+    -webkit-background-clip: text;
+
+    background-clip: text;
+
+    color: transparent;
+
+}
+
+
+.about-hero p:last-child {
+
+    color: #b8abbf;
+
+    font-size: 19px;
+
+}
+
+
+/* ================= COMMON ================= */
+
+.about-section,
+.experience-section,
+.styles-section,
+.professional-section {
+
+    padding: 90px 0;
+
+}
+
+
+.section-label {
+
+    color: #c467ff;
+
+    letter-spacing: 4px;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+}
+
+
+.section-title {
+
+    font-size: 42px;
+
+    font-weight: 800;
+
+    margin: 15px 0 25px;
+
+}
+
+
+.section-title span {
+
+    color: #ff3cac;
+
+}
+
+
+.description {
+
+    color: #a99dac;
+
+    line-height: 1.8;
+
+    font-size: 17px;
+
+}
+
+
+/* ================= DJ IMAGE ================= */
+
+.dj-image {
+
+    min-height: 500px;
+
+    border-radius: 25px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    background:
+
+        radial-gradient(
+            circle,
+            #572076,
+            #1c0b29 55%,
+            #0a0610
+        );
+
+    border: 1px solid #4a2761;
+
+    box-shadow:
+
+        0 20px 60px
+        rgba(140, 50, 220, .20);
+
+}
+
+
+.image-icon {
+
+    width: 100px;
+
+    height: 100px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #8b5cf6,
+            #ff3cac
+        );
+
+    font-size: 40px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.dj-image h2 {
+
+    font-size: 50px;
+
+    font-weight: 900;
+
+    letter-spacing: 4px;
+
+}
+
+
+.dj-image h2 span {
+
+    color: #ff3cac;
+
+}
+
+
+.dj-image p {
+
+    color: #c56cff;
+
+    letter-spacing: 6px;
+
+    font-weight: bold;
+
+}
+
+
+/* ================= BUTTON ================= */
+
+.music-btn,
+.booking-btn {
+
+    margin-top: 20px;
+
+    padding: 13px 25px;
+
+    border-radius: 30px;
+
+    border: none;
+
+    color: white;
+
+    font-weight: bold;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            #8b5cf6,
+            #ff3cac
+        );
+
+}
+
+
+.music-btn:hover,
+.booking-btn:hover {
+
+    color: white;
+
+    transform: translateY(-3px);
+
+}
+
+
+/* ================= EXPERIENCE ================= */
+
+.experience-section {
+
+    background: #0b0610;
+
+}
+
+
+.section-heading {
+
+    text-align: center;
+
+    margin-bottom: 50px;
+
+}
+
+
+.section-heading p {
+
+    color: #bf69ff;
+
+    font-size: 13px;
+
+    letter-spacing: 5px;
+
+    font-weight: bold;
+
+}
+
+
+.section-heading h2 {
+
+    font-size: 42px;
+
+    font-weight: 800;
+
+}
+
+
+.section-heading h2 span {
+
+    color: #ff3cac;
+
+}
+
+
+.heading-line {
+
+    width: 70px;
+
+    height: 4px;
+
+    margin: 15px auto;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            #8b5cf6,
+            #ff3cac
+        );
+
+    border-radius: 10px;
+
+}
+
+
+/* ================= INFO CARD ================= */
+
+.info-card {
+
+    height: 100%;
+
+    text-align: center;
+
+    padding: 35px 25px;
+
+    border-radius: 20px;
+
+    background: #140b1d;
+
+    border: 1px solid #382047;
+
+    transition: .3s;
+
+}
+
+
+.info-card:hover {
+
+    transform: translateY(-8px);
+
+    border-color: #a855f7;
+
+    box-shadow:
+
+        0 15px 40px
+        rgba(160, 70, 255, .18);
+
+}
+
+
+.card-icon {
+
+    width: 70px;
+
+    height: 70px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin: 0 auto 20px;
+
+    border-radius: 50%;
+
+    color: white;
+
+    font-size: 27px;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #8b5cf6,
+            #ff3cac
+        );
+
+}
+
+
+.info-card h3 {
+
+    font-size: 21px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.info-card p {
+
+    color: #9e91a8;
+
+    line-height: 1.7;
+
+}
+
+
+/* ================= MUSIC STYLES ================= */
+
+.styles-section {
+
+    background:
+
+        radial-gradient(
+            circle at center,
+            #1d0d2a,
+            #08050d
+        );
+
+}
+
+
+.style-box {
+
+    text-align: center;
+
+    padding: 30px 15px;
+
+    background: #120a1a;
+
+    border: 1px solid #362044;
+
+    border-radius: 15px;
+
+    transition: .3s;
+
+}
+
+
+.style-box i {
+
+    color: #bd64ff;
+
+    font-size: 30px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.style-box h4 {
+
+    font-size: 17px;
+
+    margin: 0;
+
+}
+
+
+.style-box:hover {
+
+    transform: translateY(-5px);
+
+    background: #1c0d29;
+
+    border-color: #a855f7;
+
+}
+
+
+/* ================= PROFESSIONAL ================= */
+
+.professional-section {
+
+    background: #0b0610;
+
+}
+
+
+.professional-card {
+
+    padding: 45px;
+
+    border-radius: 25px;
+
+    background: #130a1b;
+
+    border: 1px solid #3b214d;
+
+}
+
+
+.professional-card .section-heading {
+
+    margin-bottom: 40px;
+
+}
+
+
+.professional-card .col-md-4 {
+
+    border-right: 1px solid #35203f;
+
+}
+
+
+.professional-card .col-md-4:last-child {
+
+    border-right: none;
+
+}
+
+
+.professional-card i {
+
+    color: #c162ff;
+
+    font-size: 30px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.professional-card h4 {
+
+    font-size: 18px;
+
+}
+
+
+.professional-card p {
+
+    color: #9d91a5;
+
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+
+    padding: 40px 0;
+
+    background: #050308;
+
+    border-top: 1px solid #2c1939;
+
+    color: #847688;
+
+}
+
+
+footer h4 {
+
+    color: white;
+
+    font-weight: 800;
+
+    letter-spacing: 3px;
+
+}
+
+
+footer h4 i {
+
+    color: #ff3cac;
+
+}
+
+
+.footer-line {
+
+    width: 60px;
+
+    height: 3px;
+
+    margin: 15px auto;
+
+    background: #a855f7;
+
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 768px) {
+
+    .nav-link {
+
+        margin-left: 0;
+
+    }
+
+    .about-hero h1 {
+
+        font-size: 45px;
+
+    }
+
+    .section-title {
+
+        font-size: 34px;
+
+    }
+
+    .professional-card {
+
+        padding: 25px;
+
+    }
+
+    .professional-card .col-md-4 {
+
+        border-right: none;
+
+        border-bottom: 1px solid #35203f;
+
+        padding-bottom: 20px;
+
+    }
+
+    .professional-card .col-md-4:last-child {
+
+        border-bottom: none;
+
+    }
+
+}

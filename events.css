@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #08050d;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    background: rgba(5,3,10,.95);
+    border-bottom: 1px solid #352044;
+    padding: 16px 0;
+}
+
+.navbar-brand {
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.navbar-brand i {
+    color: #ff3cac;
+}
+
+.navbar-brand span {
+    color: #a855f7;
+}
+
+.nav-link {
+    color: #ddd !important;
+    margin-left: 18px;
+    font-weight: 600;
+}
+
+.nav-link.active,
+.nav-link:hover {
+    color: #c467ff !important;
+}
+
+.page-header {
+    padding: 170px 0 90px;
+    text-align: center;
+    background:
+        radial-gradient(circle,
+        #3c1455,
+        #170a24 45%,
+        #08050d 80%);
+}
+
+.page-header p:first-child {
+    color: #c467ff;
+    letter-spacing: 5px;
+    font-weight: bold;
+}
+
+.page-header h1 {
+    font-size: 60px;
+    font-weight: 900;
+}
+
+.page-header h1 span {
+    color: #ff3cac;
+}
+
+.page-header p:last-child {
+    color: #aaa0ae;
+}
+
+.events-section {
+    padding: 90px 0;
+}
+
+.event-card {
+    background: #140b1d;
+    border: 1px solid #382047;
+    border-radius: 20px;
+    padding: 30px;
+    height: 100%;
+    transition: .3s;
+}
+
+.event-card:hover {
+    transform: translateY(-7px);
+    border-color: #a855f7;
+}
+
+.event-date {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 25px;
+    background: linear-gradient(90deg,#8b5cf6,#ff3cac);
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.event-card h2 {
+    font-size: 25px;
+}
+
+.event-card p {
+    color: #a499ac;
+    line-height: 1.7;
+}
+
+.event-info {
+    margin: 15px 0;
+}
+
+.event-info i {
+    color: #bd67ff;
+    width: 25px;
+}
+
+.book-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 11px 22px;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    background: linear-gradient(90deg,#8b5cf6,#ff3cac);
+}
+
+.loading {
+    color: #aaa0ae;
+    padding: 50px;
+}
+
+footer {
+    padding: 40px 0;
+    background: #050308;
+    border-top: 1px solid #2c1939;
+    color: #827588;
+}
+
+footer h4 {
+    color: white;
+}
+
+footer i {
+    color: #ff3cac;
+}
