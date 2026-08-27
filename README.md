@@ -84,7 +84,7 @@ Allows users to contact and book DJ Mohsin.
 
 ## 👨‍💻 Author
 
-**DJ Mohsin**
+**Aaysha Pathan**
 
 ---
 
